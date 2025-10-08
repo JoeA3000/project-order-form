@@ -1,0 +1,24 @@
+<div class="project-order-form-wrapper">
+  <h2> Project Order Form </h2>
+
+  <form [formGroup]="orderForm">
+    <mat-label for="inquiryDate">Inquiry Date</mat-label>
+    <mat-form-field>
+      <input matInput id="inquiryDate" [matDatepicker]="inquiryDatePicker">
+      <mat-datepicker-toggle [for]="inquiryDatePicker"></mat-datepicker-toggle>  
+      <mat-datepicker #inquiryDatePicker></mat-datepicker>
+    </mat-form-field>
+
+    <mat-label for="name">Company or Client Name</mat-label>
+    <mat-form-field>
+      <input matInput id="name" type="text">
+    </mat-form-field>
+
+    <mat-label for="orderedBy">Requestor</mat-label>
+    <mat-form-field>
+      <input matInput id="orderedBy" type="text">
+    </mat-form-field>
+  </form>
+</div>
+
+
